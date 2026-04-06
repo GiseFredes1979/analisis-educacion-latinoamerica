@@ -1,2 +1,10 @@
-# analisis-educacion-latinoamerica
-Análisis exploratorio de indicadores educativos en América Latina para evaluar la relación entre inversión, matrícula y finalización secundaria, identificando diferencias estructurales entre países.
+# Análisis de Educación en Latinoamérica
+
+Este proyecto analiza la relación entre:
+
+- Inversión educativa (% del PBI)
+- Tasa de matrícula secundaria
+- Tasa de finalización
+- Eficiencia del sistema educativo
+
+Se utilizan datos del World Bank para comparar distintos países de la región..
