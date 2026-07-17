@@ -1,12 +1,20 @@
-Este proyecto realiza un análisis exploratorio de datos (EDA) sobre la evolución de la educación en América Latina entre 1990 y 2023.
+Análisis de Educación en Latinoamérica
 
-El objetivo es comprender cómo la inversión educativa de los países de la región se relaciona con el acceso y la mejora de sus sistemas educativos a lo largo del tiempo.
+Este proyecto realiza un análisis exploratorio de datos (EDA) sobre indicadores educativos de países de América Latina durante el período 1990-2023.
 
-A partir de este análisis, se busca responder preguntas clave como:
+El objetivo es analizar la relación entre la inversión educativa, el acceso a la educación secundaria y la capacidad de los sistemas educativos para retener estudiantes hasta la finalización del nivel secundario.
 
-¿Qué países invierten más en educación?
-¿Existe una relación entre la inversión educativa y el acceso a la educación?
-¿Qué países han logrado mayores mejoras en sus sistemas educativos en este período?
-¿Los países que más invierten realmente gastan más por alumno?
+A partir de los datos obtenidos del Banco Mundial, se analizan indicadores como:
 
-Este tipo de análisis permite identificar patrones relevantes que pueden aportar a la comprensión de políticas educativas y su impacto en la región.
+Inversión en educación (% del PBI).
+Tasa de matrícula secundaria.
+Tasa de finalización de educación secundaria.
+
+El análisis busca responder preguntas como:
+
+¿Qué países destinan mayor proporción de su PBI a educación?
+¿Existe una relación entre inversión educativa y acceso a la educación secundaria?
+¿Una mayor tasa de matrícula se traduce en mayores niveles de finalización?
+¿Qué diferencias presentan los países en términos de eficiencia de trayectoria educativa?
+
+Este estudio permite identificar patrones y diferencias entre los sistemas educativos analizados, considerando que los desafíos educativos pueden estar relacionados tanto con el acceso como con la permanencia y finalización de los estudiantes.
